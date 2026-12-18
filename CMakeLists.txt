@@ -32,7 +32,7 @@ pkg_check_modules(PKGCONFIG
         #envire_visualizer_interface
         #envire_visualizer
         #vizkit3d
-        mars_graphics
+        #mars_graphics
 )
 include_directories(${PKGCONFIG_INCLUDE_DIRS})
 link_directories(${PKGCONFIG_LIBRARY_DIRS})
